@@ -46,7 +46,7 @@ services:
       traefik.enable: "true"
       traefik.docker.network: "traefik"
       traefik.http.routers.whatsapp-mcp.entrypoints: "web-secure"
-      traefik.http.routers.whatsapp-mcp.rule: "Host(`mcp.northwind-lab.com`) && PathPrefix(`/wa-e69c3a67f3f5d9bb8b396b7b07b4d6483a0ef2cab507f05288314abfb9bcf92c/whatsapp`)"
+      traefik.http.routers.whatsapp-mcp.rule: "Host(`mcp.northwind-lab.com`) && !Host(`mcp.northwind-lab.com`)"
       traefik.http.routers.whatsapp-mcp.priority: "100"
       traefik.http.routers.whatsapp-mcp.tls: "true"
       traefik.http.routers.whatsapp-mcp.tls.certresolver: "default"
