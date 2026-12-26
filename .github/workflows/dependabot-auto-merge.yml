@@ -10,4 +10,4 @@ permissions:
 jobs:
   auto-merge:
     if: github.actor == 'dependabot[bot]'
-    uses: verygoodplugins/.github/.github/workflows/dependabot-auto-merge.yml@main
+    uses: verygoodplugins/.github/.github/workflows/dependabot-auto-merge.yml@b01d532d4cc1d3e8d4d8328dc48445725b1ab9b6 # main
